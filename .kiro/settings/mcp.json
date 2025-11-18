@@ -1,63 +1,51 @@
 {
   "mcpServers": {
     "blockscout": {
-      // for blockchain querying like token address and such
       "url": "https://mcp.blockscout.com/mcp",
-      "disabled": false
+      "disabled": true
     },
     "chrome-devtools": {
-      //for interacting with browser using ai
+      "command": "npx",
       "args": [
         "chrome-devtools-mcp@latest",
         "--browser-url=http://127.0.0.1:9222"
       ],
-      "command": "npx",
       "disabled": false
     },
     "coinbase-cdp": {
-      // for interacting with coinbase cdp
-      "disabled": true,
-      "url": "https://docs.cdp.coinbase.com/mcp"
+      "url": "https://docs.cdp.coinbase.com/mcp",
+      "disabled": true
     },
     "context7": {
-      // for looking for a docs of particular library like shadcn
+      "command": "npx",
       "args": [
         "-y",
         "@upstash/context7-mcp@latest"
       ],
-      "command": "npx",
       "disabled": false
     },
     "next-devtools": {
-      // for interacting searching nextjs docs using ai
+      "command": "npx",
       "args": [
         "-y",
         "next-devtools-mcp@latest"
       ],
-      "command": "npx",
       "disabled": false
     },
-    "para-docs": {
-      // for searching para docs
-      "disabled": false,
-      "url": "http://docs.getpara.com/mcp"
-    },
     "sequential-thinking": {
-      // sequential thinking for complex task before we do all of the thing
+      "command": "npx",
       "args": [
         "-y",
         "@modelcontextprotocol/server-sequential-thinking"
       ],
-      "command": "npx",
       "disabled": true
     },
     "tiger": {
-      // tiger is for querying postgres database easily using ai
+      "command": "tiger",
       "args": [
         "mcp",
         "start"
       ],
-      "command": "tiger",
       "disabled": true
     }
   }
